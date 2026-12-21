@@ -163,7 +163,7 @@
     "oauth-1.0a": "^2.2.2",
     "objectpath": "^2.0.0",
     "openapi-2-kong": "2.2.35-beta.3",
-    "papaparse": "^5.2.0",
+    "papaparse": "^5.7.1",
     "pdfjs-dist": "^2.5.207",
     "prop-types": "^15.6.1",
     "react": "^16.8.6",
